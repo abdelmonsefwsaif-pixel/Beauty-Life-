@@ -1,0 +1,8 @@
+{
+  "name": "Beauty life ",
+  "description": "A high-performance, multi-vendor fashion and digital services platform featuring an advanced admin dashboard, AI-powered insights, and RTL support.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
